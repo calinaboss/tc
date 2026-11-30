@@ -7,8 +7,8 @@
 
   <title>tironc</title>
   <meta name="title" content="tironc">
-  <meta name="description" content="Official website of tironc. Projects: vicecityhub.eu, whatscr.eu, LowGem horror game. Discord: t1ron | Email: tiron@tironc.it.">
-  <meta name="keywords" content="tironc, tiron c, tironc.it, vicecityhub.eu, whatscr.eu, LowGem">
+  <meta name="description" content="Official website of tironc. Projects: vicecityhub.eu, whatscr.eu, LowGem, finerigem, EzScreenRec, PyKlogger. Discord: t1ron | Email: tiron@tironc.it.">
+  <meta name="keywords" content="tironc, tiron c, tironc.it, vicecityhub.eu, whatscr.eu, LowGem, finerigem, EzScreenRec, PyKlogger">
   <meta name="author" content="tironc">
   <meta name="creator" content="tironc">
   <meta name="publisher" content="tironc">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="tironc">
   <meta property="og:title" content="tironc">
-  <meta property="og:description" content="Official website of tironc. Projects: vicecityhub.eu, whatscr.eu, LowGem. Discord: t1ron | Email: tiron@tironc.it">
+  <meta property="og:description" content="Official website of tironc. Projects: vicecityhub.eu, whatscr.eu, LowGem, finerigem, EzScreenRec, PyKlogger. Discord: t1ron | Email: tiron@tironc.it">
   <meta property="og:url" content="https://tironc.it/">
   <meta property="og:locale" content="en_US">
 
@@ -173,29 +173,30 @@
       font-size: 15px;
       font-weight: 500;
       color: #555;
-      margin: 0 0 10px 0;
+      margin: 0 0 14px 0;
       text-align: center;
     }
 
-    .projects-list {
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 24px;
       list-style: none;
       padding: 0;
       margin: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
       width: 100%;
+      max-width: 440px;
+      justify-content: center;
     }
 
-    .projects-list li {
+    .projects-grid li {
       color: #222;
       font-size: 16px;
       font-weight: 500;
       text-align: center;
     }
 
-    .projects-list li a {
+    .projects-grid li a {
       color: #222;
       font-size: 16px;
       font-weight: 500;
@@ -281,6 +282,9 @@
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
         <li>LowGem — a horror game im currently working on in UE 5.8</li>
+        <li>finerigem — simple webapp that has many countdowns and a random name selector</li>
+        <li>EzScreenRec — simple screen recorder app using electron</li>
+        <li>PyKlogger — Simple keylogger with python using pynput</li>
         <li>developed a restaurant management software</li>
         <li>made 10+ websites to agencies</li>
       </ul>
@@ -299,13 +303,31 @@
 
     <div class="projects">
       <p class="projects-title">personal projects:</p>
-      <ul class="projects-list">
+      <ul class="projects-grid">
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
         <li>
           <span class="preview-trigger" tabindex="0">
             LowGem
             <span class="preview-box">a horror game im currently working on in UE 5.8</span>
+          </span>
+        </li>
+        <li>
+          <span class="preview-trigger" tabindex="0">
+            finerigem
+            <span class="preview-box">simple webapp that has many countdowns and a random name selector</span>
+          </span>
+        </li>
+        <li>
+          <span class="preview-trigger" tabindex="0">
+            EzScreenRec
+            <span class="preview-box">simple screen recorder app using electron</span>
+          </span>
+        </li>
+        <li>
+          <span class="preview-trigger" tabindex="0">
+            PyKlogger
+            <span class="preview-box">Simple keylogger with python using pynput</span>
           </span>
         </li>
       </ul>
