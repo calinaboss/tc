@@ -1,16 +1,16 @@
 {
-  "name": "Tiron C | Calina Tiron",
-  "short_name": "Tiron C",
-  "description": "Official website of Tiron C (Calina Tiron)",
+  "name": "tironc",
+  "short_name": "tironc",
+  "description": "Official website of tironc",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fafafa",
   "theme_color": "#222222",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "/favicon.png",
       "sizes": "128x128 512x512",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
