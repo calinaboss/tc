@@ -7,8 +7,8 @@
 
   <title>tironc</title>
   <meta name="title" content="tironc">
-  <meta name="description" content="Official website of tironc. Discord: t1ron | Email: tiron@tironc.it.">
-  <meta name="keywords" content="tironc, tiron c, tironc.it">
+  <meta name="description" content="Official website of tironc. Projects: vicecityhub.eu, whatscr.eu, LowGem horror game. Discord: t1ron | Email: tiron@tironc.it.">
+  <meta name="keywords" content="tironc, tiron c, tironc.it, vicecityhub.eu, whatscr.eu, LowGem">
   <meta name="author" content="tironc">
   <meta name="creator" content="tironc">
   <meta name="publisher" content="tironc">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="tironc">
   <meta property="og:title" content="tironc">
-  <meta property="og:description" content="Official website of tironc. Discord: t1ron | Email: tiron@tironc.it">
+  <meta property="og:description" content="Official website of tironc. Projects: vicecityhub.eu, whatscr.eu, LowGem. Discord: t1ron | Email: tiron@tironc.it">
   <meta property="og:url" content="https://tironc.it/">
   <meta property="og:locale" content="en_US">
 
@@ -83,6 +83,11 @@
         ],
         "url": "https://tironc.it/",
         "email": "mailto:tiron@tironc.it",
+        "sameAs": [
+          "https://github.com/calinaboss",
+          "https://vicecityhub.eu/",
+          "https://whatscr.eu/"
+        ],
         "contactPoint": [
           {
             "@type": "ContactPoint",
@@ -95,9 +100,6 @@
             "contactType": "Email",
             "email": "tiron@tironc.it"
           }
-        ],
-        "sameAs": [
-          "https://github.com/calinaboss"
         ]
       }
     ]
@@ -110,7 +112,23 @@
       background: #fafafa;
       color: #222;
       margin: 0;
-      padding: 40px;
+      padding: 40px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      box-sizing: border-box;
+    }
+
+    main {
+      max-width: 620px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
     }
 
     h1 {
@@ -118,6 +136,7 @@
       font-weight: 500;
       letter-spacing: -0.7px;
       line-height: 1.6;
+      text-align: center;
     }
 
     a.mail-link {
@@ -141,6 +160,104 @@
       transition: background 0.2s;
     }
 
+    .projects {
+      margin-top: 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      width: 100%;
+    }
+
+    .projects-title {
+      font-size: 15px;
+      font-weight: 500;
+      color: #555;
+      margin: 0 0 10px 0;
+      text-align: center;
+    }
+
+    .projects-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .projects-list li {
+      color: #222;
+      font-size: 16px;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .projects-list li a {
+      color: #222;
+      font-size: 16px;
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .preview-trigger {
+      position: relative;
+      display: inline-block;
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 3px;
+      color: #222;
+    }
+
+    .preview-box {
+      display: none;
+      position: absolute;
+      bottom: calc(100% + 8px);
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ffffff;
+      color: #222;
+      border: 1px solid #222;
+      border-radius: 0;
+      padding: 6px 10px;
+      width: max-content;
+      max-width: 250px;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.4;
+      text-align: center;
+      z-index: 100;
+      pointer-events: none;
+      white-space: normal;
+    }
+
+    .preview-trigger:hover .preview-box,
+    .preview-trigger:focus .preview-box {
+      display: block;
+    }
+
+    .works-info {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      text-align: center;
+      width: 100%;
+    }
+
+    .works-info p {
+      margin: 0;
+      font-size: 15px;
+      color: #555;
+      line-height: 1.5;
+      text-align: center;
+    }
+
     .sr-only {
       position: absolute;
       width: 1px;
@@ -159,6 +276,15 @@
     <article>
       <h2>tironc</h2>
       <p>Official website of tironc (tironc.it).</p>
+      <p>Personal Projects & Works:</p>
+      <ul>
+        <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
+        <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
+        <li>LowGem — a horror game im currently working on in UE 5.8</li>
+        <li>developed a restaurant management software</li>
+        <li>made 10+ websites to agencies</li>
+      </ul>
+      <p>Contacts:</p>
       <ul>
         <li>Discord Contact: <strong>t1ron</strong> (click button to copy)</li>
         <li>Email Contact: <a href="mailto:tiron@tironc.it">tiron@tironc.it</a></li>
@@ -170,6 +296,25 @@
     <h1>hi, whatever you need ask it on discord or email me: <a class="mail-link" href="mailto:tiron@tironc.it">tiron@tironc.it</a></h1>
 
     <button type="button" onclick="copyUser()">Copy ds user</button>
+
+    <div class="projects">
+      <p class="projects-title">personal projects:</p>
+      <ul class="projects-list">
+        <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
+        <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
+        <li>
+          <span class="preview-trigger" tabindex="0">
+            LowGem
+            <span class="preview-box">a horror game im currently working on in UE 5.8</span>
+          </span>
+        </li>
+      </ul>
+
+      <div class="works-info">
+        <p>developed a restaurant management software</p>
+        <p>made 10+ websites to agencies</p>
+      </div>
+    </div>
   </main>
 
   <script>
